@@ -26,24 +26,24 @@ footer{margin-top:55px;border-top:1px solid #ffffff15;padding:25px 0 40px;color:
 <body>
 <header><div class="wrap top"><div class="brand">THE NIGHTCAP <span>YOUR PRIVATE HOME BAR</span></div><div class="header-right"><span class="pill">EST. 2026 · HOME EDITION</span><button class="pill" id="stockOpen">내 재료 관리</button></div></div></header>
 <main class="wrap">
-<section class="hero"><div><div class="eyebrow">A LITTLE BAR, JUST FOR YOU</div><h1>Make tonight<br><em>taste different.</em></h1><p>오늘 밤, 취향에 맞는 한 잔을 골라보세요. 재료를 확인하고, 레시피를 따라 만들고, 나만의 홈 바를 완성할 수 있습니다.</p></div><div class="hero-art"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1100&q=85" alt="칵테일 바"><div class="hero-caption">The art of a good drink.</div></div></section>
+<section class="hero"><div><div class="eyebrow">A LITTLE BAR, JUST FOR YOU</div><h1>Make tonight<br><em>taste different.</em></h1><p>오늘 밤, 취향에 맞는 한 잔을 골라보세요. 재료를 확인하고, 레시피를 따라 만들고, 나만의 홈 바를 완성할 수 있습니다. 새롭게 추가한 우유·요거트 베이스 디저트 칵테일도 만나보세요.</p></div><div class="hero-art"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1100&q=85" alt="칵테일 바"><div class="hero-caption">The art of a good drink.</div></div></section>
 <div class="toolbar"><div class="search"><input id="search" placeholder="칵테일 이름 또는 재료 검색..." autocomplete="off"></div><select class="filter" id="sort"><option value="all">전체 메뉴</option><option value="ready">현재 재료로 만들 수 있는 메뉴</option><option value="fav">즐겨찾기</option></select></div>
-<div class="tabs" id="tabs"><button class="tab active" data-cat="전체">전체</button><button class="tab" data-cat="달콤한 과일">달콤한 과일</button><button class="tab" data-cat="트로피컬">트로피컬</button><button class="tab" data-cat="데킬라">데킬라</button><button class="tab" data-cat="진 베이스">진 베이스</button><button class="tab" data-cat="디저트">디저트</button><button class="tab" data-cat="위스키">위스키</button></div>
-<div class="section-head"><div><div class="eyebrow">THE COLLECTION</div><h2>Signature Cocktails</h2></div><p id="count">15 DRINKS</p></div>
+<div class="tabs" id="tabs"><button class="tab active" data-cat="전체">전체</button><button class="tab" data-cat="달콤한 과일">달콤한 과일</button><button class="tab" data-cat="트로피컬">트로피컬</button><button class="tab" data-cat="데킬라">데킬라</button><button class="tab" data-cat="진 베이스">진 베이스</button><button class="tab" data-cat="디저트">디저트</button><button class="tab" data-cat="럼 베이스">럼 베이스</button></div>
+<div class="section-head"><div><div class="eyebrow">THE COLLECTION</div><h2>Signature Cocktails</h2></div><p id="count">25 DRINKS</p></div>
 <section class="grid" id="grid"></section>
 <footer>THE NIGHTCAP · HOME COCKTAIL COLLECTION<br>모든 레시피는 1잔 기준이며, 재료와 제품 라벨에 따라 맛과 도수는 달라질 수 있습니다. 음주는 성인에게만 허용되며, 음주 후 운전은 절대 금지입니다.</footer>
 </main>
 <div class="modal" id="detailModal"><div class="dialog"><div class="dialog-top"><img id="dImg" alt=""><button class="close" data-close="detailModal">×</button></div><div class="dialog-content"><div class="eyebrow" id="dCat"></div><h2 id="dName"></h2><div class="sub" id="dKo"></div><p class="detail-desc" id="dDesc"></p><div class="calc"><label for="servings">만들 잔 수</label><input type="number" id="servings" min="1" max="30" value="1"><span style="color:var(--muted);font-size:11px">잔 기준으로 재료 용량 자동 계산</span><div class="abv" id="abv"></div></div><div class="detail-cols"><div><h4>INGREDIENTS</h4><div id="ingredients"></div></div><div><h4>HOW TO MAKE</h4><ol class="steps" id="steps"></ol></div></div><div class="notice">예상 도수(ABV)는 알코올 도수와 재료 용량을 이용한 단순 계산값입니다. 얼음의 녹는 정도, 실제 제품 도수, 완성 후 부피에 따라 달라질 수 있습니다.</div></div></div></div>
-<div class="modal" id="stockModal"><div class="dialog" style="width:min(620px,100%)"><div class="dialog-content" style="margin:0;padding-top:25px"><button class="close" data-close="stockModal">×</button><div class="eyebrow">YOUR HOME BAR</div><h2>내 재료 관리</h2><p class="detail-desc">현재 가지고 있는 술과 믹서를 선택하세요. 선택한 재료가 모두 포함된 칵테일을 '현재 재료로 만들 수 있는 메뉴'에서 확인할 수 있습니다.</p><div class="stock-list" id="stockList"></div><p class="stock-note">※ 보유 술 7종은 기본 선택되어 있습니다. 주스·탄산음료·시럽 등 믹서는 실제 보유 여부에 맞춰 체크하세요.</p><button class="smallbtn primary" style="width:100%;padding:12px" id="saveStock">재료 저장하기</button></div></div></div>
+<div class="modal" id="stockModal"><div class="dialog" style="width:min(620px,100%)"><div class="dialog-content" style="margin:0;padding-top:25px"><button class="close" data-close="stockModal">×</button><div class="eyebrow">YOUR HOME BAR</div><h2>내 재료 관리</h2><p class="detail-desc">현재 가지고 있는 술과 믹서를 선택하세요. 선택한 재료가 모두 포함된 칵테일을 '현재 재료로 만들 수 있는 메뉴'에서 확인할 수 있습니다.</p><div class="stock-list" id="stockList"></div><p class="stock-note">※ 보유 술 8종은 기본 선택되어 있습니다. 우유·요거트·주스·탄산음료 등 믹서는 실제 보유 여부에 맞춰 체크하세요.</p><button class="smallbtn primary" style="width:100%;padding:12px" id="saveStock">재료 저장하기</button></div></div></div>
 <script>
 const spirits=[
  {id:"malibu",name:"말리부",abv:21,spirit:true},{id:"peachtree",name:"피치트리",abv:20,spirit:true},
  {id:"mozart",name:"모차르트 초콜릿 크림",abv:17,spirit:true},{id:"gin",name:"봄베이 사파이어 진",abv:47,spirit:true},
  {id:"tequila",name:"레포사도 데킬라",abv:40,spirit:true},{id:"apple",name:"스미노프 그린애플",abv:20,spirit:true},
- {id:"dewars",name:"듀어스 12년",abv:40,spirit:true}
+ {id:"baileys",name:"베일리스",abv:17,spirit:true},{id:"bacardi",name:"바카디 카르타 블랑카 화이트 럼",abv:40,spirit:true}
 ];
 const mixers=[
- ["pineapple","파인애플 주스"],["cranberry","크랜베리 주스"],["orange","오렌지 주스"],["coconut","코코넛 크림"],["milk","우유"],["tonic","토닉워터"],["soda","탄산수"],["lemon","레몬즙"],["lime","라임즙"],["grenadine","그레나딘 시럽"],["cola","콜라"],["grapefruit","자몽 탄산음료"],["sugar","설탕 시럽"],["bitters","앙고스투라 비터스"],["egg","달걀 흰자"]
+ ["pineapple","파인애플 주스"],["cranberry","크랜베리 주스"],["orange","오렌지 주스"],["coconut","코코넛 크림"],["milk","우유"],["strawberryMilk","딸기우유"],["bananaMilk","바나나우유"],["blueberryYogurt","블루베리 요거트"],["tonic","토닉워터"],["soda","탄산수"],["lemon","레몬즙"],["lime","라임즙"],["grenadine","그레나딘 시럽"],["cola","콜라"],["grapefruit","자몽 탄산음료"],["sugar","설탕 시럽"],["bitters","앙고스투라 비터스"],["egg","달걀 흰자"]
 ].map(x=>({id:x[0],name:x[1],abv:0,spirit:false}));
 const all=[...spirits,...mixers], byId=Object.fromEntries(all.map(x=>[x.id,x]));
 const drinks=[
@@ -60,15 +60,25 @@ const drinks=[
  {id:11,name:"Green Apple Tonic",ko:"그린 애플 토닉",cat:"진 베이스",desc:"풋사과의 달콤한 향과 토닉의 쌉쌀함이 만나는 가벼운 칵테일.",img:"photo-1544145945-f90425340c7e",ingredients:[["apple",45],["tonic",150],["lime",10]],steps:["얼음을 채운 잔에 그린애플 리큐르를 붓습니다.","토닉워터와 라임즙을 넣습니다.","가볍게 저어 마무리합니다."]},
  {id:12,name:"Chocolate Milk",ko:"초콜릿 밀크",cat:"디저트",desc:"모차르트 초콜릿 크림 리큐르로 만드는 달콤하고 부드러운 디저트 드링크.",img:"photo-1513558161293-cdaf765edfd4",ingredients:[["mozart",45],["milk",120]],steps:["얼음을 넣은 셰이커에 초콜릿 리큐르와 우유를 넣습니다.","부드럽게 흔들어 섞습니다.","차가운 잔에 따라냅니다."]},
  {id:13,name:"Chocolate Coconut",ko:"초콜릿 코코넛",cat:"디저트",desc:"초콜릿 크림과 코코넛의 달콤하고 진한 디저트 스타일.",img:"photo-1546173159-315724a31696",ingredients:[["mozart",40],["malibu",20],["milk",100]],steps:["셰이커에 모든 재료와 얼음을 넣습니다.","충분히 흔들어 차갑게 섞습니다.","작은 잔에 따라 제공합니다."]},
- {id:14,name:"Whisky Highball",ko:"위스키 하이볼",cat:"위스키",desc:"듀어스 12년의 풍미를 탄산으로 산뜻하게 즐기는 방식.",img:"photo-1551538827-9c037cb4f32a",ingredients:[["dewars",45],["soda",150]],steps:["긴 잔에 큰 얼음을 넣고 잔을 차갑게 합니다.","위스키를 붓고 차가운 탄산수를 천천히 채웁니다.","탄산이 빠지지 않도록 한 번만 가볍게 젓습니다."]},
- {id:15,name:"Whisky Sour",ko:"위스키 사워",cat:"위스키",desc:"위스키의 깊은 향에 레몬의 산미와 단맛을 더한 클래식.",img:"photo-1514362545857-3bc16c4c7d1b",ingredients:[["dewars",45],["lemon",25],["sugar",15],["egg",20]],steps:["셰이커에 위스키, 레몬즙, 설탕 시럽, 달걀 흰자를 넣습니다.","얼음 없이 먼저 흔들어 거품을 냅니다.","얼음을 넣고 다시 흔든 뒤 잔에 따라냅니다."]}
+ {id:14,name:"Cuba Libre",ko:"쿠바 리브레",cat:"트로피컬",desc:"화이트 럼과 콜라, 라임이 어우러지는 산뜻한 클래식.",img:"photo-1551538827-9c037cb4f32a",ingredients:[["bacardi",45],["cola",120],["lime",10]],steps:["하이볼 잔에 얼음을 가득 넣습니다.","화이트 럼과 라임즙을 붓고 콜라를 채웁니다.","가볍게 한 번 저어 완성합니다."]},
+ {id:15,name:"Daiquiri",ko:"다이키리",cat:"럼 베이스",desc:"화이트 럼과 라임, 설탕 시럽으로 만드는 산뜻한 클래식.",img:"photo-1514362545857-3bc16c4c7d1b",ingredients:[["bacardi",50],["lime",25],["sugar",15]],steps:["셰이커에 화이트 럼, 라임즙, 설탕 시럽과 얼음을 넣습니다.","차갑게 흔들어 충분히 섞습니다.","차가운 칵테일 잔에 걸러 따릅니다."]},
+ {id:16,name:"Strawberry Baileys",ko:"스트로베리 베일리스",cat:"디저트",desc:"딸기우유의 달콤함과 베일리스의 크리미한 풍미를 살린 디저트 칵테일.",img:"photo-1546173159-315724a31696",ingredients:[["baileys",40],["strawberryMilk",150]],steps:["잔에 얼음을 넣습니다.","베일리스를 붓고 차가운 딸기우유를 천천히 넣습니다.","바 스푼으로 부드럽게 섞어 바로 제공합니다."]},
+ {id:17,name:"Strawberry Chocolate Cream",ko:"스트로베리 초코 크림",cat:"디저트",desc:"초콜릿 크림 리큐르와 딸기우유가 만나는 딸기 초콜릿 디저트 스타일.",img:"photo-1513558161293-cdaf765edfd4",ingredients:[["mozart",40],["strawberryMilk",130]],steps:["셰이커에 얼음과 초콜릿 크림 리큐르를 넣습니다.","딸기우유를 더해 짧게 흔듭니다.","차가운 잔에 따라 바로 제공합니다."]},
+ {id:18,name:"Strawberry Coconut",ko:"스트로베리 코코넛",cat:"디저트",desc:"말리부의 코코넛 향과 딸기우유의 부드러운 단맛을 조합한 창작 칵테일.",img:"photo-1544145945-f90425340c7e",ingredients:[["malibu",35],["strawberryMilk",140]],steps:["얼음을 채운 잔에 말리부를 붓습니다.","딸기우유를 천천히 부어줍니다.","가볍게 저어 차갑게 제공합니다."]},
+ {id:19,name:"Banana Rum Milk",ko:"바나나 럼 밀크",cat:"디저트",desc:"화이트 럼의 은은한 향을 바나나우유가 부드럽게 감싸는 칵테일.",img:"photo-1546173159-315724a31696",ingredients:[["bacardi",35],["bananaMilk",150]],steps:["얼음을 채운 잔에 화이트 럼을 붓습니다.","차가운 바나나우유를 넣습니다.","부드럽게 저어 바로 제공합니다."]},
+ {id:20,name:"Banana Coconut",ko:"바나나 코코넛",cat:"디저트",desc:"말리부와 바나나우유를 조합한 달콤한 열대과일 디저트 칵테일.",img:"photo-1544145945-f90425340c7e",ingredients:[["malibu",35],["bananaMilk",150]],steps:["얼음이 든 잔에 말리부를 붓습니다.","바나나우유를 넣습니다.","바 스푼으로 천천히 섞어 완성합니다."]},
+ {id:21,name:"Banana Peach",ko:"바나나 피치",cat:"디저트",desc:"복숭아 리큐르의 향과 바나나우유의 달콤함이 어우러지는 부드러운 조합.",img:"photo-1513558161293-cdaf765edfd4",ingredients:[["peachtree",30],["bananaMilk",150]],steps:["잔에 얼음을 넣고 피치트리를 붓습니다.","바나나우유를 천천히 부어줍니다.","가볍게 섞어 차갑게 제공합니다."]},
+ {id:22,name:"Banana Chocolate",ko:"바나나 초콜릿",cat:"디저트",desc:"바나나우유와 초콜릿 크림 리큐르로 만드는 밀크셰이크 스타일의 칵테일.",img:"photo-1513558161293-cdaf765edfd4",ingredients:[["mozart",35],["bananaMilk",150]],steps:["셰이커에 얼음과 초콜릿 크림 리큐르를 넣습니다.","바나나우유를 넣고 짧게 흔듭니다.","차가운 잔에 따라냅니다."]},
+ {id:23,name:"Blueberry Peach Yogurt",ko:"블루베리 피치 요거트",cat:"디저트",desc:"블루베리 요거트의 새콤달콤함에 복숭아 향을 더한 크리미한 창작 칵테일.",img:"photo-1490474418585-ba9bad8fd0ea",ingredients:[["peachtree",35],["blueberryYogurt",150]],steps:["블루베리 요거트를 먼저 부드럽게 저어줍니다.","얼음이 든 잔에 피치트리를 넣고 요거트를 더합니다.","천천히 섞어 바로 제공합니다."]},
+ {id:24,name:"Blueberry Rum Yogurt",ko:"블루베리 럼 요거트",cat:"디저트",desc:"화이트 럼의 가벼운 향과 블루베리 요거트의 과일 풍미를 살린 스무디형 칵테일.",img:"photo-1490474418585-ba9bad8fd0ea",ingredients:[["bacardi",30],["blueberryYogurt",150]],steps:["블루베리 요거트를 부드럽게 풀어줍니다.","럼과 요거트를 블렌더 또는 셰이커에 넣습니다.","짧게 섞어 차갑게 제공합니다."]},
+ {id:25,name:"Blueberry Malibu Yogurt",ko:"블루베리 말리부 요거트",cat:"디저트",desc:"코코넛 향의 말리부와 블루베리 요거트를 조합한 달콤한 디저트 칵테일.",img:"photo-1490474418585-ba9bad8fd0ea",ingredients:[["malibu",30],["blueberryYogurt",150]],steps:["블루베리 요거트를 먼저 부드럽게 저어줍니다.","얼음이 든 잔에 말리부와 요거트를 넣습니다.","천천히 섞어 바로 제공합니다."]}
 ];
-const defaultStock=new Set([...spirits.map(x=>x.id)]);
+const defaultStock=new Set([...spirits.map(x=>x.id),"strawberryMilk","bananaMilk","blueberryYogurt"]);
 let stock=new Set(defaultStock), favorites=new Set(), category="전체", current=null;
 try{
  const savedStock=JSON.parse(localStorage.getItem("nightcap-stock")||"null");
  const savedFav=JSON.parse(localStorage.getItem("nightcap-favorites")||"[]");
- if(Array.isArray(savedStock)) stock=new Set(savedStock);
+ if(Array.isArray(savedStock)) stock=new Set([...savedStock,...spirits.map(x=>x.id),"strawberryMilk","bananaMilk","blueberryYogurt"]);
  if(Array.isArray(savedFav)) favorites=new Set(savedFav);
 }catch(e){}
 const $=id=>document.getElementById(id);
